@@ -132,7 +132,7 @@ def rotate_board(board, times=1):
     return b
 
 def move(board, direction):
-    rotations = {'a': 0, 'd': 2, 'w': 1, 's': 3}
+    rotations = {'a': 0, 'd': 2, 'w': 3, 's': 1}
     rotated = rotate_board(board, rotations[direction])
     moved, points = move_left(rotated)
     board[:] = rotate_board(rotated, (4 - rotations[direction]) % 4)
